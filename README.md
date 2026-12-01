@@ -36,6 +36,8 @@ PLCs run most of the machines in factories, water plants and warehouses, but the
 - [PLC Simulator](https://plcsimulationsoftware.com/) - Browser-based ladder logic practice against simulated machines with automatic grading, plus wiring and HMI exercises; free tier and a no-install first exercise. 🆓/💵 (Disclosure: maintained by the author of this list.)
 - [OpenPLC Editor](https://github.com/thiagoralves/OpenPLC_Editor) - Open-source IEC 61131-3 editor with a built-in simulation mode. 🆓
 
+- [PLCCalcs](https://plccalcs.com/) - Browser-based interactive simulator and calculator suite for 16/32-bit Masked Move (MVM) bitwise instructions, 4–20 mA analog scaling, Modbus RTU CRC-16 frames, IEEE-754 float word swap, and PID tuning. 🆓
+
 ## Tutorials and Courses
 
 - [Siemens SCE](https://www.siemens.com/sce) - Siemens Automation Cooperates with Education: free learning and training documents for TIA Portal, aimed at teachers and students. 🆓
