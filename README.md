@@ -68,6 +68,7 @@ PLCs run most of the machines in factories, water plants and warehouses, but the
 - [Awesome Mechatronics](https://github.com/engyasin/awesome-mechatronics) - Mechatronics books, courses and software, including an industrial automation section.
 - [Awesome Industrial Control System Security](https://github.com/hslatman/awesome-industrial-control-system-security) - ICS security resources.
 - [Awesome Industrial Protocols](https://github.com/Orange-Cyberdefense/awesome-industrial-protocols) - Security-oriented resources on industrial network protocols.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual resource guide linking industrial robotics software and simulator projects for further learning. 🆓
 
 ## Contributing
 
