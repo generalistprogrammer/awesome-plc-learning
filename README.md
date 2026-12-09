@@ -35,6 +35,7 @@ PLCs run most of the machines in factories, water plants and warehouses, but the
 - [PLC Fiddle](https://www.plcfiddle.com/) - Minimal ladder logic editor and simulator that runs in the browser. 🆓
 - [PLC Simulator](https://plcsimulationsoftware.com/) - Browser-based ladder logic practice against simulated machines with automatic grading, plus wiring and HMI exercises; free tier and a no-install first exercise. 🆓/💵 (Disclosure: maintained by the author of this list.)
 - [OpenPLC Editor](https://github.com/thiagoralves/OpenPLC_Editor) - Open-source IEC 61131-3 editor with a built-in simulation mode. 🆓
+- [LearnSCADA Sim](https://learnscada.com/learnscada-sim) - Offline Modbus TCP device simulator for Windows or Docker that stands in for up to 20 devices from their register maps, so you can practise connecting an HMI or SCADA project without hardware; reads are free, writes need a paid licence. 🆓/💵
 
 ## Tutorials and Courses
 
