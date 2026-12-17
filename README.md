@@ -44,6 +44,8 @@ PLCs run most of the machines in factories, water plants and warehouses, but the
 - [SolisPLC](https://www.solisplc.com/) - Tutorials and guides focused on Allen-Bradley/Rockwell and Siemens platforms. 🆓/💵
 - [Ladder Logic World](https://www.ladderlogicworld.com/) - Beginner-friendly articles on ladder logic instructions and patterns. 🆓
 
+- [Offline machine input pulse exercise](https://github.com/freezweb/maschinenmeldungen-lernen/blob/main/raw-io-impulse/README.md) - A fictional, hardware-free example of debouncing and sampling gaps in digital machine signals. 🆓
+
 ## Books
 
 - [Programmable Logic Controllers](https://openlibrary.org/search?q=Programmable+Logic+Controllers+Petruzella) by Frank D. Petruzella - Widely used textbook in technical colleges; hardware, ladder logic and troubleshooting. 💵
