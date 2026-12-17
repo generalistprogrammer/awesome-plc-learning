@@ -38,6 +38,8 @@ PLCs run most of the machines in factories, water plants and warehouses, but the
 
 ## Tutorials and Courses
 
+- [Offline machine input pulse exercise](https://github.com/freezweb/maschinenmeldungen-lernen/blob/main/raw-io-impulse/README.md) - A fictional, hardware-free example of debouncing and sampling gaps in digital machine signals. 🆓
+
 - [Siemens SCE](https://www.siemens.com/sce) - Siemens Automation Cooperates with Education: free learning and training documents for TIA Portal, aimed at teachers and students. 🆓
 - [PLC Academy](https://www.plcacademy.com/) - Free written tutorials covering ladder logic, Structured Text and PLC basics. 🆓
 - [RealPars](https://www.realpars.com/) - Video courses on PLCs, SCADA and industrial networks; a large free library on the [RealPars YouTube channel](https://www.youtube.com/@RealPars). 🆓/💵
