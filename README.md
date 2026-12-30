@@ -19,6 +19,7 @@ PLCs run most of the machines in factories, water plants and warehouses, but the
 
 - [IEC 61131-3](https://en.wikipedia.org/wiki/IEC_61131-3) - The standard behind the five PLC languages (Ladder Diagram, Function Block Diagram, Structured Text, Instruction List, Sequential Function Chart).
 - [PLCopen](https://www.plcopen.org/) - Industry body publishing IEC 61131-3 guidelines, including motion-control and safety function blocks and coding guidelines. 🆓
+- [PNP/NPN PLC Wiring Wizard](https://replacemysensor.com/tools/pnp-npn-plc-wiring-wizard/) - Compare sourcing and sinking sensor outputs with PLC input wiring without buying hardware. 🆓
 
 ## Programming Software With Free or Learning Editions
 
